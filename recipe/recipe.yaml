@@ -1,5 +1,5 @@
 context:
-  version: "66.13.1"
+  version: "66.14.0"
 
 package:
   name: unocss
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@unocss/cli/-/cli-${{ version }}.tgz
-  sha256: 2edebefc44f6b7468cfafc19a46ab2b9f3fca4cb9dfb0311e9f9c7d68fea3b6b
+  sha256: 65c4cdb15226273f73f4499360c5703ce7baa94a15269779c1af649bed2cf626
 
 build:
   noarch: generic
